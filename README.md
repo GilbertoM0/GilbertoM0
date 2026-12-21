@@ -18,7 +18,7 @@
 
 <br>
 
-- A passionate Self-taught Front-end developer, project: [link](https://play.google.com/store/apps/details?id=com.dannysancor.playquiniela&pcampaignid=web_share)
+- A passionate Self-taught Front-end developer, best project: [PLAY QUINIELA MX](https://play.google.com/store/apps/details?id=com.dannysancor.playquiniela&pcampaignid=web_share)
 - Playing Valorant at spare time
 - Currently learning Web Development by Self
 - Personal website [link](https://gilbertoportafolio.vercel.app/)
