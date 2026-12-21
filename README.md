@@ -18,10 +18,10 @@
 
 <br>
 
-- A passionate Self-taught Front-end developer
+- A passionate Self-taught Front-end developer, project: [link](https://play.google.com/store/apps/details?id=com.dannysancor.playquiniela&pcampaignid=web_share)
 - Playing Valorant at spare time
 - Currently learning Web Development by Self
-- Personal website [link](https://)
+- Personal website [link](https://gilbertoportafolio.vercel.app/)
 - I’m currently open for an Intern or a new job opportunity, this is [my resume](https://read.cv/gilmacias)
 
 <br><br>
